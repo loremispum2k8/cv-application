@@ -1,0 +1,157 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "arial";
+}
+body{
+  width: 100%;
+}
+#root{
+  display: flex;
+  padding: 50px 30px;
+  justify-content: center;
+  width: 100%;
+}
+input{
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid grey;
+  outline: none;
+}
+
+h3{
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.group{
+  border: 1px solid grey;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  gap: 60px;
+  width: 700px;
+}
+.general,.education, .educationInputs, .practicalExperience, .practicalInputs{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.educationInputs, .practicalInputs{
+  width: auto;
+}
+label{
+  display: flex;
+  gap: 10px;
+}
+.inputOutput{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  width: 100%;
+  justify-content: space-between;
+  position: relative;
+}
+.educationOutputs,.practicalOutputs{
+  border-left: 1px solid grey;
+  height: auto;
+  padding: 10px 20px 10px 40px;
+  display: flex;
+  width: 97%;
+  height: 305px;
+  overflow-y: scroll;
+  position: relative;
+  margin-left: 10px;
+}
+.educationOutputs{
+  height: 194px;
+}
+.educationOutputs ul, .practicalOutputs ul{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
+.educationRow, .jobRow{
+  position: relative;
+}
+.deleteEducation, .deleteWork{
+  position: absolute;
+  right: 0;
+  top: 0;
+  transform: translateX(120%) translateY(-8px);
+  cursor: pointer;
+  font-size: 20px;
+  color: red;
+}
+label{
+  display: flex;
+  flex-direction: column;
+}
+.studyYears{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+input[type=number]{
+  padding-right: 5px;
+  width: 65px;
+}.experienceDate{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+
+button{
+  padding: 5px 10px;
+  width: fit-content;  
+  cursor: pointer;
+  border: 1px solid grey;
+  outline: none;
+  border-radius: 10px;
+  margin-top: -30px;
+}
+.finishBtn{
+  padding: 10px 10px;
+  margin-top: 0px;
+  width: 100%;
+  color: white;
+  background-color: rgb(67, 67, 67);
+  border: none;
+}
+
+
+.showGroup{
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.description{
+  font-size: 14px;
+  color: grey;
+  margin-top: -5px;
+}
+.generals{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.studies,.jobs{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.studies li,.jobs li{
+  list-style-type: none;
+}
+
+.studies ul, .jobs ul{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
